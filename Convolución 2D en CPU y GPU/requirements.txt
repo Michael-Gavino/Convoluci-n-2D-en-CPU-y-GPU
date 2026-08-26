@@ -1,0 +1,19 @@
+# Proyecto 3 — Convolución 2D en CPU y GPU
+# ==========================================
+# Instalar DENTRO del entorno conda conv2d:
+#   pip install -r requirements.txt
+#
+# O usar el environment.yml completo:
+#   conda env create -f environment.yml
+
+numpy>=1.24.0
+Pillow>=9.5.0
+matplotlib>=3.7.0
+scipy>=1.10.0
+mpi4py>=3.1.4
+
+# CuPy: instalar manualmente según versión de CUDA
+# Ver versión con: nvcc --version
+#
+# CUDA 11.x:  pip install cupy-cuda11x
+# CUDA 12.x:  pip install cupy-cuda12x

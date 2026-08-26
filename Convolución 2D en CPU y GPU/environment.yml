@@ -1,0 +1,17 @@
+name: conv2d
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pillow
+  - matplotlib
+  - scipy
+  - openmpi
+  - mpi4py
+  - pip
+  - pip:
+      # Descomentar según versión de CUDA (ver: nvcc --version)
+      # - cupy-cuda11x   # CUDA 11.x
+      - cupy-cuda12x   # CUDA 12.x
